@@ -1,5 +1,5 @@
 <?php
-const TIMEOUT = 15; // This is 15 minutes in seconds. 60 * 15 = 900
+const TIMEOUT = 900; // This is 15 minutes in seconds. 60 * 15 = 900
 date_default_timezone_set('Asia/Kuala_Lumpur');
 
 // Secure session cookie creation
