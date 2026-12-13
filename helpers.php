@@ -19,5 +19,5 @@ function load_users(string $file): array
     if(!is_file($file)){
         throw new \RuntimeException("Fail pengguna tiada: $file");
     }
-    retrun require $file;
+    return require $file;
 }
