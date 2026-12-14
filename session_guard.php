@@ -27,6 +27,7 @@ function require_login(): void
     }
     if(time() - $_SESSION['last_activity'] > TIMEOUT){
         header('Location: login.php?error=timeout');
+        end_session();
         exit;
     }
     $_SESSION['last_activity'] = time();
